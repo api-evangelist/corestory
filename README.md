@@ -72,7 +72,7 @@ CoreStory is an AI code intelligence platform that ingests large brownfield and 
 
 Everything profiled for CoreStory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/corestory/](https://apis.io/providers/corestory/)** — or go straight to one of the APIs or properties below.
 
-### APIs (47)
+### APIs (54)
 
 - [CoreStory Admin API](https://apis.io/apis/corestory/corestory-admin-api/) — The admin API from CoreStory — 6 operation(s) for admin.
 - [CoreStory API Debugging API](https://apis.io/apis/corestory/corestory-api-debugging-api/) — The api_debugging API from CoreStory — 2 operation(s) for api_debugging.
@@ -91,7 +91,6 @@ Everything profiled for CoreStory is published on APIs.io rather than in this re
 - [CoreStory Events API](https://apis.io/apis/corestory/corestory-events-api/) — The events API from CoreStory — 1 operation(s) for events.
 - [CoreStory Files API](https://apis.io/apis/corestory/corestory-files-api/) — The files API from CoreStory — 3 operation(s) for files.
 - [CoreStory Github Integration API](https://apis.io/apis/corestory/corestory-github-integration-api/) — The github_integration API from CoreStory — 10 operation(s) for github_integration.
-- [CoreStory Github Webhooks API](https://apis.io/apis/corestory/corestory-github-webhooks-api/) — The github_webhooks API from CoreStory — 1 operation(s) for github_webhooks.
 - [CoreStory Languages API](https://apis.io/apis/corestory/corestory-languages-api/) — The languages API from CoreStory — 1 operation(s) for languages.
 - [CoreStory Marketplace API](https://apis.io/apis/corestory/corestory-marketplace-api/) — The marketplace API from CoreStory — 6 operation(s) for marketplace.
 - [CoreStory MCP Protocol API](https://apis.io/apis/corestory/corestory-mcp-protocol-api/) — The mcp_protocol API from CoreStory — 3 operation(s) for mcp_protocol.
@@ -121,6 +120,14 @@ Everything profiled for CoreStory is published on APIs.io rather than in this re
 - [CoreStory Version API](https://apis.io/apis/corestory/corestory-version-api/) — The version API from CoreStory — 1 operation(s) for version.
 - [CoreStory Webhooks API](https://apis.io/apis/corestory/corestory-webhooks-api/) — The webhooks API from CoreStory — 2 operation(s) for webhooks.
 - [CoreStory Workflows API](https://apis.io/apis/corestory/corestory-workflows-api/) — The workflows API from CoreStory — 7 operation(s) for workflows.
+- [CoreStory Git Providers API](https://apis.io/apis/corestory/corestory-git-providers-api/) — The git-providers API from CoreStory — 1 operation(s) for git-providers.
+- [CoreStory Git Webhooks API](https://apis.io/apis/corestory/corestory-git-webhooks-api/) — The git_webhooks API from CoreStory — 2 operation(s) for git_webhooks.
+- [CoreStory Loc API](https://apis.io/apis/corestory/corestory-loc-api/) — The loc API from CoreStory — 1 operation(s) for loc.
+- [CoreStory Prds API](https://apis.io/apis/corestory/corestory-prds-api/) — The prds API from CoreStory — 5 operation(s) for prds.
+- [CoreStory Project Selections API](https://apis.io/apis/corestory/corestory-project-selections-api/) — The project-selections API from CoreStory — 2 operation(s) for project-selections.
+- [CoreStory Sio Actions API](https://apis.io/apis/corestory/corestory-sio-actions-api/) — The sio-actions API from CoreStory — 3 operation(s) for sio-actions.
+- [CoreStory Support API](https://apis.io/apis/corestory/corestory-support-api/) — The support API from CoreStory — 1 operation(s) for support.
+- [CoreStory Usage API](https://apis.io/apis/corestory/corestory-usage-api/) — The usage API from CoreStory — 1 operation(s) for usage.
 
 ### Published properties
 
@@ -136,7 +143,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Corestory Agentic Access](https://apis.io/agentic-access/corestory/corestory-agentic-access/)
+- [CoreStory Agentic Access](https://apis.io/agentic-access/corestory/corestory-agentic-access/)
+
+#### JSON Schema (113)
+
+The data models the API reads and writes.
+
+- [ActionCostsResponse](https://apis.io/schemas/corestory/corestory-action-costs-response/)
+- [AdminMetricsResponse](https://apis.io/schemas/corestory/corestory-admin-metrics-response/)
+- [AdminOrganizationListResponse](https://apis.io/schemas/corestory/corestory-admin-organization-list-response/)
+- [AdminUserSummary](https://apis.io/schemas/corestory/corestory-admin-user-summary/)
+- [ApiKeyCreateRequest](https://apis.io/schemas/corestory/corestory-api-key-create-request/)
+- [ApiKeyCreateResponse](https://apis.io/schemas/corestory/corestory-api-key-create-response/)
+- [ApiKeyListResponse](https://apis.io/schemas/corestory/corestory-api-key-list-response/)
+- [ApiKeyRefreshRequest](https://apis.io/schemas/corestory/corestory-api-key-refresh-request/)
+- [ApiKeyResponse](https://apis.io/schemas/corestory/corestory-api-key-response/)
+- [ApiKeyRevokeResponse](https://apis.io/schemas/corestory/corestory-api-key-revoke-response/)
+- [ArtifactItem](https://apis.io/schemas/corestory/corestory-artifact-item/)
+- [ArtifactUpdateRequest](https://apis.io/schemas/corestory/corestory-artifact-update-request/)
+- [BillingSessionResponse](https://apis.io/schemas/corestory/corestory-billing-session-response/)
+- [Body_generate_quality_metrics](https://apis.io/schemas/corestory/corestory-body-generate-quality-metrics/)
+- [Body_update_marketplace_configuration](https://apis.io/schemas/corestory/corestory-body-update-marketplace-configuration/)
+- [Body_validate_document](https://apis.io/schemas/corestory/corestory-body-validate-document/)
+- [BranchesListResponse](https://apis.io/schemas/corestory/corestory-branches-list-response/)
+- [CacheSetRequest](https://apis.io/schemas/corestory/corestory-cache-set-request/)
+- [CacheTTLUpdate](https://apis.io/schemas/corestory/corestory-cache-ttlupdate/)
+- [CatalogDetail](https://apis.io/schemas/corestory/corestory-catalog-detail/)
+- [CatalogListResponse](https://apis.io/schemas/corestory/corestory-catalog-list-response/)
+- [CIUPlanResponse](https://apis.io/schemas/corestory/corestory-ciuplan-response/)
+- [ConversationCreateRequest](https://apis.io/schemas/corestory/corestory-conversation-create-request/)
+- [ConversationResponse](https://apis.io/schemas/corestory/corestory-conversation-response/)
+- [ConversationSettingsResponse](https://apis.io/schemas/corestory/corestory-conversation-settings-response/)
+- …and 88 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Corestory Context](https://apis.io/jsonld/corestory/corestory-context/)
 
 #### Collections (47)
 
@@ -173,21 +217,33 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Corestory Openapi Overlay](https://apis.io/overlays/corestory/corestory-openapi-overlay/)
+- [CoreStory Openapi Overlay](https://apis.io/overlays/corestory/corestory-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CoreStory API Rules](https://apis.io/rules/corestory/corestory-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Corestory Authentication](https://apis.io/security/corestory/corestory-authentication/)
-- [Corestory Domain Security](https://apis.io/security/corestory/corestory-domain-security/)
-- [Corestory Vulnerability Disclosure](https://apis.io/security/corestory/corestory-vulnerability-disclosure/)
+- [CoreStory Authentication](https://apis.io/security/corestory/corestory-authentication/)
+- [CoreStory Domain Security](https://apis.io/security/corestory/corestory-domain-security/)
+- [CoreStory Vulnerability Disclosure](https://apis.io/security/corestory/corestory-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Corestory Scopes](https://apis.io/scopes/corestory/corestory-scopes/)
+- [CoreStory Scopes](https://apis.io/scopes/corestory/corestory-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [CoreStory Plans Pricing](https://apis.io/plans/corestory/corestory-plans-pricing/)
 
 ## Where to find this API
 
@@ -197,27 +253,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.corestory.ai)
 - [Getting started](https://docs.corestory.ai/getting-started/getting-started)
 - [API reference](https://c2s.corestory.ai/docs)
+- [Pricing](https://corestory.ai/pricing)
 - [Sign up](https://app.corestory.ai)
 - [Support](https://corestory.ai/contact)
 - [Blog](https://corestory.ai/blog)
 - [Security](https://corestory.ai/security)
-- [Terms of service](https://corestory.ai/terms-of-service)
+- [Trust centre](https://trust.corestory.ai/)
 - [Privacy policy](https://corestory.ai/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 46.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 52.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 21.1 |
+| Access clarity | 21.3 |
 
-**Agent readiness 53.8** — agent-ready (gated down from agent-native)
+**Agent readiness 53.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -242,6 +299,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
 
