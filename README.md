@@ -145,14 +145,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [CoreStory Agentic Access](https://apis.io/agentic-access/corestory/corestory-agentic-access/)
 
-#### JSON Schema (113)
+#### JSON Schema (167)
 
 The data models the API reads and writes.
 
 - [ActionCostsResponse](https://apis.io/schemas/corestory/corestory-action-costs-response/)
+- [ActionDispatchResult](https://apis.io/schemas/corestory/corestory-action-dispatch-result/)
 - [AdminMetricsResponse](https://apis.io/schemas/corestory/corestory-admin-metrics-response/)
 - [AdminOrganizationListResponse](https://apis.io/schemas/corestory/corestory-admin-organization-list-response/)
 - [AdminUserSummary](https://apis.io/schemas/corestory/corestory-admin-user-summary/)
+- [AllSectionsResponse](https://apis.io/schemas/corestory/corestory-all-sections-response/)
 - [ApiKeyCreateRequest](https://apis.io/schemas/corestory/corestory-api-key-create-request/)
 - [ApiKeyCreateResponse](https://apis.io/schemas/corestory/corestory-api-key-create-response/)
 - [ApiKeyListResponse](https://apis.io/schemas/corestory/corestory-api-key-list-response/)
@@ -161,20 +163,18 @@ The data models the API reads and writes.
 - [ApiKeyRevokeResponse](https://apis.io/schemas/corestory/corestory-api-key-revoke-response/)
 - [ArtifactItem](https://apis.io/schemas/corestory/corestory-artifact-item/)
 - [ArtifactUpdateRequest](https://apis.io/schemas/corestory/corestory-artifact-update-request/)
+- [BasicSuccessResponse](https://apis.io/schemas/corestory/corestory-basic-success-response/)
 - [BillingSessionResponse](https://apis.io/schemas/corestory/corestory-billing-session-response/)
+- [Body_clone_sample_project](https://apis.io/schemas/corestory/corestory-body-clone-sample-project/)
 - [Body_generate_quality_metrics](https://apis.io/schemas/corestory/corestory-body-generate-quality-metrics/)
 - [Body_update_marketplace_configuration](https://apis.io/schemas/corestory/corestory-body-update-marketplace-configuration/)
 - [Body_validate_document](https://apis.io/schemas/corestory/corestory-body-validate-document/)
 - [BranchesListResponse](https://apis.io/schemas/corestory/corestory-branches-list-response/)
 - [CacheSetRequest](https://apis.io/schemas/corestory/corestory-cache-set-request/)
 - [CacheTTLUpdate](https://apis.io/schemas/corestory/corestory-cache-ttlupdate/)
+- [CancelIngestionResponse](https://apis.io/schemas/corestory/corestory-cancel-ingestion-response/)
 - [CatalogDetail](https://apis.io/schemas/corestory/corestory-catalog-detail/)
-- [CatalogListResponse](https://apis.io/schemas/corestory/corestory-catalog-list-response/)
-- [CIUPlanResponse](https://apis.io/schemas/corestory/corestory-ciuplan-response/)
-- [ConversationCreateRequest](https://apis.io/schemas/corestory/corestory-conversation-create-request/)
-- [ConversationResponse](https://apis.io/schemas/corestory/corestory-conversation-response/)
-- [ConversationSettingsResponse](https://apis.io/schemas/corestory/corestory-conversation-settings-response/)
-- …and 88 more published on APIs.io
+- …and 142 more published on APIs.io
 
 #### JSON-LD (1)
 
